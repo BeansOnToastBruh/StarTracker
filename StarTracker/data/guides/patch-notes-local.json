@@ -1,5 +1,19 @@
 [
   {
+    "id": "startracker-1.0.43",
+    "version": "1.0.43",
+    "title": "StarTracker 1.0.43",
+    "date": "2026-12-04",
+    "startrackerNotes": [
+      "Alpha 4.10.3 LIVE support: IAE 2956, Vanduul Incursion, RSI Galaxy, Anvil Liberator, and the 4.10.3 RSI patch notes card (21429).",
+      "UEX stock checks prefer 4.10.3-tagged terminals. Older 4.10.x rows still score above unrelated patches.",
+      "High Risk Target bounty reputation estimates use 4,000 BHG rep when a datamine still lists the old 2,000.",
+      "Game loops cover the new salvage buffers (Reclaimer 448 SCU, MOTH 240, Vulture 16, Fortune 14, Salvation 8) and mark Discovery Month as ended.",
+      "Refreshed catalog seed (311 ships, 1704 items) and mission payout index (1832 wiki missions). Exec hangar timer seed is 4.10.3-LIVE server 13190956.",
+      "LIVE patch version, RSI page list, and contract balance tweaks now live in one module so the next patch is a single edit."
+    ]
+  },
+  {
     "id": "startracker-1.0.42",
     "version": "1.0.42",
     "title": "StarTracker 1.0.42",

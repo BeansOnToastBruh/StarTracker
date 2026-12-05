@@ -1,5 +1,40 @@
 [
   {
+    "id": "iae-2956",
+    "title": "IAE 2956 (4.10.3)",
+    "summary": "Alpha 4.10.3 LIVE is IAE 2956 at New Babbage. The RSI Galaxy and Anvil Liberator are flyable, and several ships are in-game for aUEC for the first time.",
+    "tips": [
+      "Build label on the launcher: 4.10.3-LIVE.13165946. Long-term persistence was kept.",
+      "Galaxy cargo module goes from 64 SCU to 720 SCU. Liberator carries ships and ground vehicles and can service anything parked inside.",
+      "New aUEC stock: Tiburon and Starlite at New Deal, Ironclad / Pitbull / Starlite at Teach's on Levski, Ironclad Assault / Pitbull / Basher at Rundown, M80 and Tyilui at Astro Armada.",
+      "Carrack, Perseus, Starlancer, Starlancer TAC, Hammerhead, and Tiburon now use Size 3 radars."
+    ],
+    "relatedTabs": ["catalog-ships", "guides-fleet", "guides-loadout", "guides-patch-notes"]
+  },
+  {
+    "id": "vanduul-nyx",
+    "title": "Vanduul Incursion (Nyx)",
+    "summary": "InterSec Defense Solutions is hiring against Vanduul forces in Nyx, including the Mauler. Contracts start at InterSec rank 1, alongside the existing tech-smuggling work.",
+    "tips": [
+      "Vanduul AI ships carry more ammo and regenerate it faster.",
+      "Mauler weapons hit harder. The hull was reduced to compensate.",
+      "Size 5 and Size 7 torpedoes now arm at 700m.",
+      "Session Missions and Rewards still log these contracts from Game.log."
+    ],
+    "relatedTabs": ["missions", "rewards", "guides-fleet", "kills"]
+  },
+  {
+    "id": "salvage-4103",
+    "title": "Salvage buffers (4.10.3)",
+    "summary": "Hull munching capacity went up and the disintegration field is wider, so holding a cut is less exact.",
+    "tips": [
+      "Reclaimer 240 → 448 SCU. Argo MOTH 64 → 240 SCU.",
+      "Vulture 13 → 16 SCU. MISC Fortune 13 → 14 SCU. RSI Salvation 6 → 8 SCU.",
+      "Refresh the ship catalog if builder cards still show the old cargo numbers."
+    ],
+    "relatedTabs": ["catalog-ships", "guides-fleet", "guides-commodities"]
+  },
+  {
     "id": "hauling",
     "title": "Cargo hauling",
     "summary": "Buy commodities low at one TDD, sell high at another. Profit is spread per SCU minus fuel, time, and risk.",
@@ -25,12 +60,10 @@
   },
   {
     "id": "discovery-month",
-    "title": "RSI Discovery Month (4.10.2)",
-    "summary": "Alpha 4.10.2 runs RSI Discovery Month across Stanton: combat, hauling, salvage, and mining contract tracks, plus a Constellation rental offer for the new Mk V Centaurus.",
+    "title": "RSI Discovery Month (4.10.2, ended)",
+    "summary": "4.10.2 event. Discovery Month tracks and the Centaurus rental offer are not the current live event. 4.10.3 is IAE 2956 and the Vanduul Incursion.",
     "tips": [
-      "Pick up Discovery Month contracts from your mobiGlas while the event window is live.",
-      "Complete the Constellation Rental Offer track for a short Centaurus + Skylark rental.",
-      "Constellation Mk IV hulls were reworked this patch — refresh catalog if Ship Builder looks stale.",
+      "Constellation Mk IV hull changes from 4.10.2 are still in the game. Refresh the catalog if Ship Builder looks stale.",
       "Session Missions and Rewards tabs log contracts and payouts when Game.log records them."
     ],
     "relatedTabs": ["missions", "rewards", "catalog-ships", "guides-fleet"]
@@ -98,6 +131,7 @@
     "summary": "Contracts, bunkers, and PvP bounties. StarTracker tracks missions, kills, deaths, and payouts from Game.log.",
     "tips": [
       "Rewards tab shows confirmed aUEC or wiki estimates when the log omits cash.",
+      "High Risk Target bounties award 4,000 Bounty Hunters Guild rep in 4.10.3 (was 2,000). Estimates apply that even if an older datamine still says 2,000.",
       "Missions tab tracks Foxwell defend, Headhunters ambush, and other contracts.",
       "Kills tab highlights PvP bounty completions."
     ],

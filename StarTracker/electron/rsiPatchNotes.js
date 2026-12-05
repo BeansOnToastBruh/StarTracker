@@ -1,15 +1,16 @@
 const { BrowserWindow } = require("electron");
+const { RSI_PATCH_PAGES, CURRENT_LIVE_PATCH } = require("./livePatch");
 
-const RSI_ALPHA_4102_URL =
-  "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21351-Star-Citizen-Alpha-4102";
-const RSI_ALPHA_4101_URL =
-  "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21330-Star-Citizen-Alpha-4101";
-const RSI_ALPHA_410_URL =
-  "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21293-Star-Citizen-Alpha-410";
-const RSI_ALPHA_49_URL =
-  "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21245-Star-Citizen-Alpha-49";
-const RSI_ALPHA_48_URL =
-  "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21168-Star-Citizen-Alpha-48";
+function rsiUrl(version) {
+  return RSI_PATCH_PAGES.find((p) => p.majorVersion === version)?.url || null;
+}
+
+const RSI_ALPHA_4103_URL = rsiUrl("4.10.3");
+const RSI_ALPHA_4102_URL = rsiUrl("4.10.2");
+const RSI_ALPHA_4101_URL = rsiUrl("4.10.1");
+const RSI_ALPHA_410_URL = rsiUrl("4.10");
+const RSI_ALPHA_49_URL = rsiUrl("4.9");
+const RSI_ALPHA_48_URL = rsiUrl("4.8");
 
 let hiddenWin = null;
 
@@ -40,7 +41,7 @@ async function expandRsiPatchSections(win) {
  * RSI patch pages are client-rendered; this only works inside Electron.
  */
 async function fetchRsiPlainText(
-  url = RSI_ALPHA_49_URL,
+  url = RSI_ALPHA_4103_URL || RSI_ALPHA_49_URL,
   { timeoutMs = 15000, settleMs = 1200 } = {}
 ) {
   if (!BrowserWindow) {
@@ -94,6 +95,8 @@ function closeRsiPatchWindow() {
 }
 
 module.exports = {
+  CURRENT_LIVE_PATCH,
+  RSI_ALPHA_4103_URL,
   RSI_ALPHA_4102_URL,
   RSI_ALPHA_4101_URL,
   RSI_ALPHA_410_URL,

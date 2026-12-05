@@ -8,39 +8,9 @@ const {
   normalizeRsiUrl,
   wikiCommLinkUrl,
 } = require("./patchNotesFormat");
+const { RSI_PATCH_PAGES } = require("./livePatch");
 
-const RSI_STACKED_PATCH_PAGES = [
-  {
-    wikiId: 21351,
-    versionRe: /^4\.10\.2$/,
-    majorVersion: "4.10.2",
-    url: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21351-Star-Citizen-Alpha-4102",
-  },
-  {
-    wikiId: 21330,
-    versionRe: /^4\.10\.1$/,
-    majorVersion: "4.10.1",
-    url: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21330-Star-Citizen-Alpha-4101",
-  },
-  {
-    wikiId: 21293,
-    versionRe: /^4\.10$/,
-    majorVersion: "4.10",
-    url: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21293-Star-Citizen-Alpha-410",
-  },
-  {
-    wikiId: 21245,
-    versionRe: /^4\.9(?:\.\d+)?$/,
-    majorVersion: "4.9",
-    url: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21245-Star-Citizen-Alpha-49",
-  },
-  {
-    wikiId: 21168,
-    versionRe: /^4\.8(?:\.\d+)?$/,
-    majorVersion: "4.8",
-    url: "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21168-Star-Citizen-Alpha-48",
-  },
-];
+const RSI_STACKED_PATCH_PAGES = RSI_PATCH_PAGES;
 
 const UEX_BASE = "https://api.uexcorp.space/2.0";
 const WIKI_COMM_LINKS = "https://api.star-citizen.wiki/api/comm-links";
@@ -514,16 +484,10 @@ async function fetchPatchNotesRemote() {
         rsiUrl: page.url,
         wikiUrl: wikiCommLinkUrl(page.wikiId),
         headline: `Star Citizen Alpha ${page.majorVersion}`,
-        intro:
-          page.majorVersion === "4.10.2"
-            ? [
-                "RSI Discovery Month, Constellation Mk IV rework, physics networking overhaul, and bug fixes.",
-                "Open the RSI patch notes link for the full LIVE build list.",
-              ]
-            : [
-                "Official RSI patch notes for this LIVE build.",
-                "Open the RSI link below for the full feature and bug-fix list.",
-              ],
+        intro: page.fallbackIntro || [
+          "Official RSI patch notes for this LIVE build.",
+          "Open the RSI link below for the full feature and bug-fix list.",
+        ],
         sections: [],
         source: "rsi-link",
         isGamePatch: true,

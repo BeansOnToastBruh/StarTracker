@@ -9,7 +9,7 @@ const STOCK_FRESH_MS = 48 * 60 * 60 * 1000;
 const STOCK_STALE_MS = 72 * 60 * 60 * 1000;
 
 /** Current LIVE patch label used to prefer matching UEX rows. */
-const CURRENT_LIVE_PATCH = "4.10.2";
+const { CURRENT_LIVE_PATCH } = require("./livePatch");
 
 function stockAgeMs(raw, nowMs = Date.now()) {
   const modified = Number(raw?.date_modified);

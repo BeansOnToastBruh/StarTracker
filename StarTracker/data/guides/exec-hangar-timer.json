@@ -1,14 +1,14 @@
 {
-  "versionInfo": "Seeded from Arkanis Exec-Hangar config · Patch 4.10.2-LIVE · Server 12881860",
+  "versionInfo": "Seeded from Arkanis Exec-Hangar config · Patch 4.10.3-LIVE · Server 13190956",
   "attribution": {
     "name": "ArkanisCorporation / Exec-Hangar",
     "url": "https://github.com/ArkanisCorporation/Exec-Hangar",
     "note": "Community-calibrated global hangar cycle. Not affiliated with CIG."
   },
   "serverStartTimes": {
-    "initialOpenTime": "2026-10-10T01:24:26.820000Z",
-    "openDurationMs": 3900123,
-    "closeDurationMs": 7200227
+    "initialOpenTime": "2026-11-12T19:01:40.977000Z",
+    "openDurationMs": 3900092,
+    "closeDurationMs": 7200170
   },
   "remoteConfigUrl": "https://raw.githubusercontent.com/ArkanisCorporation/Exec-Hangar/main/config.json"
 }

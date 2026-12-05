@@ -6,6 +6,8 @@ const https = require("https");
 const WIKI_API = "https://api.star-citizen.wiki/api/missions";
 const UEX_CONTRACTS = "https://api.uexcorp.space/2.0/contracts";
 const SC_CODEX_CONTRACTS = "https://sc-codex.ru/api/public/v1/contracts";
+const { applyLiveContractBalance } = require("./livePatch");
+
 const CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 const UEX_TTL_MS = 24 * 60 * 60 * 1000;
 const TITLE_LOOKUP_TTL_MS = 6 * 60 * 60 * 1000;
@@ -147,7 +149,7 @@ function normalizeTitle(title) {
 
 function expandSeedRow(row) {
   if (!row?.u) return null;
-  return {
+  return applyLiveContractBalance({
     uuid: row.u,
     title: row.t || null,
     reward_min: row.rm,
@@ -159,7 +161,7 @@ function expandSeedRow(row) {
     debug_name: row.d || null,
     link: row.l || null,
     estimateSource: "wiki_seed",
-  };
+  });
 }
 
 function loadSeedIndex() {
